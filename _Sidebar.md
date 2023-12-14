@@ -1,6 +1,6 @@
 ## Home
 
-* [Home](https://github.com/Nicholas-cool/P4_MoneyArrangeModule/wiki/Home)
+* [Home](https://github.com/Nicholas-cool/P4_MoneyArrangeModule/wiki)
 
 ## Communication
 
