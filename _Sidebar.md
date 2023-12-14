@@ -1,4 +1,4 @@
 ## Communication
 
-* [FAQ]()
+* [Q&A]()
 * [To Be Added]()
