@@ -19,7 +19,7 @@
 
 - 对当月总体资金用度、或某一个类型的资金用度，设定计划和进行预警（使用进度条显示已用金额）。
 
-### 五、优化条目
+### 五、其他优化条目
 
-- 自动填充自定义项从`templates/04_money_arrange_module/04_money_record_auto_complete_data.html`文件，修改到数据库表中。使得所有用户数据都存放在`data.db`。
+暂无
 
